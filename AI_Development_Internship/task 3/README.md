@@ -62,8 +62,6 @@ task 3
 ├── requirements.txt
 ├── Dockerfile
 ├── README.md
-├── report.pdf
-└── outout.txt
 ```
 
 ## FastAPI Application
