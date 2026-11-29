@@ -121,12 +121,12 @@ The models were evaluated using:
 
 The project generates the following visualizations:
 
-* Customer churn distribution
-* Model performance comparison
-* Logistic Regression confusion matrix
-* Random Forest confusion matrix
-* ROC curve comparison
-* Random Forest feature importance
+<img width="400" height="400" alt="churn_distribution" src="https://github.com/user-attachments/assets/1172bcf9-41be-4288-bb85-5b501f11e9ab" />
+<img width="400" height="400" alt="feature_importance" src="https://github.com/user-attachments/assets/6d68940c-b62f-4414-aa9b-89faba070892" />
+<img width="400" height="400" alt="logistic_confusion_matrix" src="https://github.com/user-attachments/assets/ce3263e5-d95f-44f3-a3c4-2dcd470e3508" />
+<img width="400" height="400" alt="model_comparison" src="https://github.com/user-attachments/assets/e25cd052-7481-46df-88f1-81d4254780fb" />
+<img width="400" height="400" alt="random_forest_confusion_matrix" src="https://github.com/user-attachments/assets/7366b611-90e7-4637-affa-291d0fc111e3" />
+<img width="400" height="400" alt="roc_curve" src="https://github.com/user-attachments/assets/3c843079-b73b-463e-8d41-9fc54c507b2a" />
 
 ## 11. Important Features
 
