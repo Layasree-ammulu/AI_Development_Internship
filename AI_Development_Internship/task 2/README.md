@@ -52,10 +52,6 @@ task 2
 ├── dataset
 │   └── mnist.npz
 │
-├── sample_images
-│   ├── seven.png
-│   └── six.png
-│
 ├── mnist_digit_classifier.py
 ├── predict_digit.py
 ├── mnist_digit_model.keras
@@ -122,11 +118,10 @@ mnist_digit_model.keras
 
 The training program generates:
 
-* `sample_digits.png` - Sample MNIST images
-* `accuracy_curve.png` - Training and validation accuracy
-* `loss_curve.png` - Training and validation loss
-* `confusion_matrix.png` - Confusion matrix
-* `sample_predictions.png` - Example predictions
+<img width="400" height="400" alt="sample_digits" src="https://github.com/user-attachments/assets/44fe4cc5-2d11-4b54-9f7f-3f4677911b10" />
+<img width="400" height="400" alt="accuracy_curve" src="https://github.com/user-attachments/assets/af2a960a-8e91-4fcf-9134-9b725ad4bb4a" />
+<img width="400" height="400" alt="confusion_matrix" src="https://github.com/user-attachments/assets/96bc67d4-46c2-49c1-ba10-ade24d40ab8a" />
+<img width="400" height="400" alt="loss_curve" src="https://github.com/user-attachments/assets/4bda9989-af1e-4096-bf3d-85bd56393a3b" />
 
 ## Predicting a New Image
 
